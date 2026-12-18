@@ -270,3 +270,8 @@ def count_words(text):
     return counts
 print(count_words("The cat and the hat. The cat, oh! Is that the cat?"))
 
+n=[10,20,30]
+print(n[False])
+print(n[True])
+print(n[::-1])
+print(n[-1])
