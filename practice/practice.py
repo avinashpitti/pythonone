@@ -17,3 +17,15 @@ print(np.median(data))
 print(statistics.mode(data))
 
 print(0.1+0.2==0.3)
+
+a=20
+b=10
+if a>10:
+    if b>5:
+        print("A")
+    else:
+        print("B")
+elif a==20:
+    print("C")
+else:
+    print("D")
