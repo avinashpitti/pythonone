@@ -29,3 +29,31 @@ elif a==20:
     print("C")
 else:
     print("D")
+
+sales=[100,200,300,400]
+sales=np.array([sales])
+with_gst=sales*1.18
+print(with_gst)
+
+
+marks=[45, 78, 32, 90, 61, 28]
+marks=np.array([marks])
+passed=marks[marks>=40]
+print(passed)
+
+import pandas as pd
+data={
+    'eid':[1,2,3],
+    'ename':['suresh','ramesh','rajesh'],
+    'esal':[30000,35000,40000]
+}
+
+df=pd.DataFrame(data)
+print(df)
+
+high_earners=df[df['esal']>32000]
+print(high_earners)
+
+df1=pd.read_csv("employees.csv")
+print(df1.head())
+print(df1.info())
