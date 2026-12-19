@@ -8,3 +8,12 @@ x=[1,2,3,4]
 print(x[::-1])
 
 print([i*2 for i in x])
+
+import numpy as np
+import statistics
+data=[10,20,30,20,40,120]
+print(np.mean(data))
+print(np.median(data))
+print(statistics.mode(data))
+
+print(0.1+0.2==0.3)
