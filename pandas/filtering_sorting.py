@@ -17,3 +17,11 @@ print(df[(df['dept']=='HR') | (df['dept']=='Sales')])
 
 # matching a list of values(.isin(), like sql IN)
 print(df[df['dept'].isin(['HR','IT'])])
+
+
+# sorting data
+print("***************sorting data******************")
+print(df.sort_values('esal'))
+print(df.sort_values('esal',ascending=False))
+print("***********sort by dept then esal**************")
+print(df.sort_values(['dept','esal'],ascending=[True,False]))
